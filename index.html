@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>refresh — plant drinks</title>
+    <meta name="description" content="All plant-based drinks: oat, almond, soy, hibiscus, baobab & more. 100% plant drinks.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- External CSS (styles.css must be in same folder) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <div class="logo-picture">
+                <img src="https://i.pinimg.com/736x/ed/27/1f/ed271f77c7d5c8123208d1f8a6404995.jpg" alt="SIP N CHILL">
+            </div>
+            <div class="brand-text">
+                <h1>SIPP N CHILL <span style="font-size:0.9rem; background:#0b7a5a20; padding:2px 12px; border-radius:40px;">Drinks company</span></h1>
+                <small> · Juice · mocktail · smoothie · MILKSHAKE · </small>
+            </div>
+        </div>
+        <div class="cart-summary" id="cartSummary" tabindex="0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><path d="M3 3h2l.8 2M7 13h10l3-7H6.1"/><circle cx="9" cy="19" r="2"/><circle cx="19" cy="19" r="2"/></svg>
+            <span>Cart</span>
+            <span class="count" id="cartCount">0</span>
+        </div>
+    </header>
+    
+    <main id="homePage" class="page active-page">
+        <section class="hero">
+            <div class="hero-left">
+                <h2>🥤 SIP N CHILL</h2>
+                <p>· Juice · mocktail · smoothie · Milkshake ·</p>
+            </div>
+            <div class="hero-right">
+                <img src="https://i.pinimg.com/736x/ed/27/1f/ed271f77c7d5c8123208d1f8a6404995.jpg" alt="Drinks">
+            </div>
+        </section>
+
+        <div class="controls">
+            <div class="search"><input type="search" id="searchInput" placeholder="🔍 Search drinks..."></div>
+            <nav class="filters">
+                <button data-filter="all" class="active">All drinks</button>
+            </nav>
+        </div>
+
+        <section class="grid" id="productGrid">
+            <article class="card" data-name="beetroot juice" data-category="juice" data-price="60">
+                <div class="img"><img src="https://i.pinimg.com/736x/b2/6a/54/b26a54ea14ff779b4a59f76a1fe030c9.jpg" alt="beetroot juice"></div>
+                <div class="badges"><span class="badge drink">🥤 beetroot juice</span></div>
+                <h3 class="title">beetroot juice</h3>
+                <div class="meta"><span class="price">60</span><button class="add">Add</button></div>
+            </article>
+
+            <article class="card" data-name="pineapple juice" data-category="juice" data-price="60">
+                <div class="img"><img src="https://i.pinimg.com/736x/7a/97/fd/7a97fd291c2416dff6aa29e55088bc2c.jpg" alt="pineapple juice"></div>
+                <div class="badges"><span class="badge drink">🥤 pineapple juice</span></div>
+                <h3 class="title">pineapple juice</h3>
+                <div class="meta"><span class="price">60</span><button class="add">Add</button></div>
+            </article>
+
+            <article class="card" data-name="watermelon juice" data-category="juice" data-price="70">
+                <div class="img"><img src="https://i.pinimg.com/736x/18/e7/da/18e7da068367328100f4e7812aa840e7.jpg" alt="watermelon juice"></div>
+                <div class="badges"><span class="badge drink">🥤 watermelon juice</span></div>
+                <h3 class="title">watermelon juice</h3>
+                <div class="meta"><span class="price">70</span><button class="add">Add</button></div>
+            </article>
+
+            <article class="card" data-name="mango banana smoothie" data-category="smoothie" data-price="150">
+                <div class="img"><img src="https://i.pinimg.com/736x/fd/48/be/fd48bef4c873d1f4e918e84de2dce588.jpg" alt="mango banana smoothie"></div>
+                <div class="badges"><span class="badge drink">🥤 mango banana smoothie</span></div>
+                <h3 class="title">mango banana smoothie</h3>
+                <div class="meta"><span class="price">150</span><button class="add">Add</button></div>
+            </article>
+
+            <article class="card" data-name="chia smoothie" data-category="smoothie" data-price="150">
+                <div class="img"><img src="https://i.pinimg.com/736x/25/e1/ec/25e1ec20cd85778f532a638f221e7697.jpg" alt="chia smoothie"></div>
+                <div class="badges"><span class="badge drink">🥤 chia smoothie</span></div>
+                <h3 class="title">chia smoothie</h3>
+                <div class="meta"><span class="price">150</span><button class="add">Add</button></div>
+            </article>
+
+            <article class="card" data-name="strawberry milkshake" data-category="milkshake" data-price="120">
+                <div class="img"><img src="https://i.pinimg.com/736x/07/44/54/0744544e9d9858102455c79677ce11ab.jpg" alt="strawberry milkshake"></div>
+                <div class="badges"><span class="badge drink">🥤 strawberry milkshake</span></div>
+                <h3 class="title">strawberry milkshake</h3>
+                <div class="meta"><span class="price">120</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="vanilla milkshake" data-category="milkshake" data-price="120">
+                <div class="img"><img src="https://i.pinimg.com/736x/ee/bc/2d/eebc2d23277d5a9c62baf01a5a6a7bbc.jpg" alt="vanilla milkshake"></div>
+                <div class="badges"><span class="badge drink">🥤 vanilla milkshake</span></div>
+                <h3 class="title">vanilla milkshake</h3>
+                <div class="meta"><span class="price">120</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="oreo milkshake" data-category="milkshake" data-price="180">
+                <div class="img"><img src="https://i.pinimg.com/736x/10/9c/d2/109cd288493a97b4232a0ee7565660ba.jpg" alt="oreo milkshake"></div>
+                <div class="badges"><span class="badge drink">🥤 oreo milkshake</span></div>
+                <h3 class="title">oreo milkshake</h3>
+                <div class="meta"><span class="price">180</span><button class="add">Add</button></div>
+            </article>
+
+            <article class="card" data-name="orange juice" data-category="juice" data-price="99">
+                <div class="img"><img src="https://i.pinimg.com/736x/ca/d5/a5/cad5a5c441f201a1cf8e9d8010e93641.jpg" alt="Orange juice"></div>
+                <div class="badges"><span class="badge drink">🥤 Orange juice</span></div>
+                <h3 class="title">Orange juice</h3>
+                <div class="meta"><span class="price">99</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="blueberry mocktail" data-category="mocktail" data-price="199">
+                <div class="img"><img src="https://i.pinimg.com/736x/b6/2f/98/b62f98e8d1fe18349fae67d637a17a34.jpg" alt="Blue berry mocktail"></div>
+                <div class="badges"><span class="badge drink">🥤 Blue berry mocktail</span></div>
+                <h3 class="title">Blue berry mocktail</h3>
+                <div class="meta"><span class="price">199</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="flat white coffee" data-category="coffee" data-price="170">
+                <div class="img"><img src="https://i.pinimg.com/736x/64/37/7f/64377f9ffef3b74fb48f3c1878b21544.jpg" alt="Flat white coffee"></div>
+                <div class="badges"><span class="badge drink">🥤 Flat white coffee</span></div>
+                <h3 class="title">Flat white coffee</h3>
+                <div class="meta"><span class="price">170</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="coconut water" data-category="drink" data-price="99">
+                <div class="img"><img src="https://i.pinimg.com/736x/4a/4c/e2/4a4ce2562c0d84401e9051dbcad6a4d6.jpg" alt="coconut water"></div>
+                <div class="badges"><span class="badge drink">🥤 Coconut Water</span></div>
+                <h3 class="title">Coconut Water</h3>
+                <div class="meta"><span class="price">99</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="redbull" data-category="energy" data-price="280">
+                <div class="img"><img src="https://i.pinimg.com/736x/0b/50/69/0b50698673686408b65e74c5e6f957e2.jpg" alt="Redbull"></div>
+                <div class="badges"><span class="badge drink">🥤 Redbull</span></div>
+                <h3 class="title">Redbull</h3>
+                <div class="meta"><span class="price">280</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="sodas" data-category="soda" data-price="69">
+                <div class="img"><img src="https://i.pinimg.com/736x/79/6c/34/796c34906c9111f02f41a319298a261b.jpg" alt="sodas"></div>
+                <div class="badges"><span class="badge drink">🥤 Sodas</span></div>
+                <h3 class="title">Sodas</h3>
+                <div class="meta"><span class="price">69</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="cucumber lemonade" data-category="lemonade" data-price="180">
+                <div class="img"><img src="https://i.pinimg.com/736x/26/8c/e3/268ce3328bb5dfde29c84dcd680745bc.jpg" alt="Cucumber lemonade"></div>
+                <div class="badges"><span class="badge drink">🥤 Cucumber Lemonade</span></div>
+                <h3 class="title">Cucumber Lemonade</h3>
+                <div class="meta"><span class="price">180</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="custard milkshake" data-category="milkshake" data-price="75">
+                <div class="img"><img src="https://i.pinimg.com/736x/f5/1f/b9/f51fb9ed371b2e02a5d1376a53196137.jpg" alt="Custard Milkshake"></div>
+                <div class="badges"><span class="badge drink">🥤 Custard Milkshake</span></div>
+                <h3 class="title">Custard Milkshake</h3>
+                <div class="meta"><span class="price">75</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="stella artois" data-category="alcohol" data-price="150">
+                <div class="img"><img src="https://i.pinimg.com/736x/22/5b/a5/225ba539e1835f105bb106de0f326dc7.jpg" alt="Stella artois"></div>
+                <div class="badges"><span class="badge drink">🥤 Stella Artois</span></div>
+                <h3 class="title">Stella Artois</h3>
+                <div class="meta"><span class="price">150</span><button class="add">Add</button></div>
+            </article>
+            
+            <article class="card" data-name="americano coffee" data-category="coffee" data-price="89">
+                <div class="img"><img src="https://i.pinimg.com/736x/c4/28/de/c428de35cd029996b4df9c02d6c629d6.jpg" alt="Americano Coffee"></div>
+                <div class="badges"><span class="badge drink">🥤 Americano Coffee</span></div>
+                <h3 class="title">Americano Coffee</h3>
+                <div class="meta"><span class="price">89</span><button class="add">Add</button></div>
+            </article>
+        </section>
+    </main>
+    
+    <main id="aboutPage" class="page">
+        <div class="about-container">
+            <h2>🌿 about refresh</h2>
+            <div class="mission-block">
+                <h3>our focus: Drinks</h3>
+                <p>This website is a student-centered online platform designed to make ordering drinks simple, fast, and affordable. Built with university life in mind, it offers a wide selection of beverages, from coffee and tea to smoothies and energy drinks available at the tap of a button. The site emphasizes convenience with easy navigation, secure payments, and campus delivery options, while also creating a social hub through student discounts, loyalty rewards, and personalized recommendations.</p>
+            </div>
+            <h3>why only drinks?</h3>
+            <p>To provide university students with a fast, affordable, and convenient online platform to order their favorite drinks whether coffee, smoothies, or energy boosters while offering personalized recommendations, student discounts, and a seamless campus delivery experience.</p>
+            <h3>our impact</h3>
+            <p>✅ 1.2 million litres of plant milk sold<br>✅ 15,000+ happy customers<br>✅ supporting small-scale farmers of coconut, almond, Coffee, and mocktail</p>
+        </div>
+    </main>
+    
+    <main id="termsPage" class="page">
+        <div class="terms-container">
+            <h2>📜 Terms & Conditions</h2>
+            <p>Last updated: February 2026</p>
+            <h3>1. Acceptance of Terms</h3>
+            <p>By using refresh, you agree to these Terms.</p>
+            <h3>2. Products & Pricing</h3>
+            <p>We exclusively sell plant-based drinks. All beverages are 100% vegan. Prices in <strong>Kenyan Shillings (KES)</strong>.</p>
+            <h3>3. Order & Payment</h3>
+            <p>Secure payment processing. You agree to pay the listed price.</p>
+            <h3>4. Shipping & Returns</h3>
+            <p>Nationwide shipping. Drink items are non-returnable for hygiene reasons unless damaged on arrival.</p>
+            <p style="margin-top:40px;">📧 hello@refresh.gmail.com</p>
+        </div>
+    </main>
+
+    <main id="contactPage" class="page">
+        <div class="contact-checkout-container">
+            <h2>📞 Contact & checkout</h2>
+            <p class="subtitle">Questions about our drinks? Ready to order?</p>
+            
+            <div class="contact-info">
+                <div class="phone">254115001635</div>
+                <p style="margin-top: 12px; color: var(--accent); font-weight: 600;">Call or WhatsApp for quick support</p>
+            </div>
+
+            <div class="location-section">
+                <div class="location-header">
+                    <span style="font-size: 2rem;">📍</span>
+                    <h3>Quick delivery - set your location</h3>
+                </div>
+                
+                <div class="location-status">
+                    <div class="location-details">
+                        <span class="location-icon">📍</span>
+                        <div>
+                            <div class="location-text" id="locationText">Location not detected yet</div>
+                            <div class="location-coords" id="locationCoords">—</div>
+                            <div class="location-address" id="locationAddress"></div>
+                        </div>
+                    </div>
+                    <button class="btn-location" id="detectLocationBtn">
+                        <span>🔍</span> Detect my location
+                    </button>
+                </div>
+                
+                <div class="location-error" id="locationError">
+                    Unable to detect location. Please enable location services or enter manually.
+                </div>
+                
+                <div class="delivery-estimate" id="deliveryEstimate" style="display: none;">
+                    ⏱️ Estimated delivery to your area: <strong>15 TO 20 minutes</strong>
+                </div>
+                
+                <div style="margin-top: 20px;">
+                    <details style="cursor: pointer;">
+                        <summary style="color: var(--accent); font-weight: 600;">✏️ Enter address manually</summary>
+                        <div style="margin-top: 16px;">
+                            <input type="text" id="manualAddress" placeholder="Enter your delivery address" style="width: 100%; padding: 14px 18px; border-radius: 30px; border: 1px solid #d3e4db; font-size: 1rem;">
+                            <button class="submit-btn" style="margin-top: 12px; padding: 12px 24px;" onclick="saveManualAddress()">Save address</button>
+                        </div>
+                    </details>
+                </div>
+            </div>
+
+            <div class="split-layout">
+                <div class="contact-form">
+                    <h3>Send us a message</h3>
+                    <form id="contactForm" onsubmit="event.preventDefault(); showToast('📨 Message sent (demo)');">
+                        <div class="form-group">
+                            <label for="name">Your name</label>
+                            <input type="text" id="name" placeholder="e.g., FELISTER" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" placeholder="felister@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" placeholder="I have a question about..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send message</button>
+                    </form>
+                </div>
+
+                <div class="checkout-preview">
+                    <h3>Your drink order</h3>
+                    <div id="checkoutItemsPreview">
+                        <div class="preview-item"><span>No items</span><span>KSh 0</span></div>
+                    </div>
+                    <div class="preview-total" id="checkoutTotalPreview">
+                        <span>Total</span><span>0</span>
+                    </div>
+                    
+                    <div id="deliveryLocationSummary" style="margin: 20px 0; padding: 12px; background: #e0f0e8; border-radius: 20px; display: none;">
+                        <span style="font-weight: 600;">🚚 Deliver to:</span> 
+                        <span id="deliveryLocationDisplay">—</span>
+                    </div>
+                    
+                    <div class="checkout-placeholder-note">
+                        ✅ Demo checkout actual payment gateway would be integrated
+                    </div>
+                    <button class="submit-btn" style="margin-top: 20px; width: 100%;" onclick="showToast('🛒 Checkout demo')">Complete order (demo)</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <button id="goToHome">🏠 Home</button>
+            <button id="goToAbout">📖 About</button>
+            <button id="goToTerms">📄 Terms</button>
+            <button id="goToContact">📞 Contact/Checkout</button>
+        </div>
+        <div>© <span id="year"></span> SIPP N CHILL DRINKS </div>
+    </footer>
+
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <h2>🛒 Your cart</h2>
+            <button class="close-drawer" id="closeDrawer">×</button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer"><div class="empty-cart-message">Your cart is empty.</div></div>
+        <div class="drawer-footer">
+            <div class="cart-total" id="cartTotal">0</div>
+            <button class="checkout-btn" disabled>Checkout</button>
+        </div>
+    </div>
+    
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div id="toastMessage" class="toast">Item added</div>
+
+    <script>
+        (function() {
+            // Set current year in footer
+            document.getElementById('year').textContent = new Date().getFullYear();
+            
+            // Page navigation elements
+            const homePage = document.getElementById('homePage');
+            const aboutPage = document.getElementById('aboutPage');
+            const termsPage = document.getElementById('termsPage');
+            const contactPage = document.getElementById('contactPage');
+            const goHomeBtn = document.getElementById('goToHome');
+            const goAboutBtn = document.getElementById('goToAbout');
+            const goTermsBtn = document.getElementById('goToTerms');
+            const goContactBtn = document.getElementById('goToContact');
+
+            // Function to show selected page
+            function showPage(pageToShow) {
+                [homePage, aboutPage, termsPage, contactPage].forEach(p => p.classList.remove('active-page'));
+                pageToShow.classList.add('active-page');
+                closeDrawer();
+            }
+
+            // Navigation event listeners
+            goHomeBtn.addEventListener('click', () => showPage(homePage));
+            goAboutBtn.addEventListener('click', () => showPage(aboutPage));
+            goTermsBtn.addEventListener('click', () => showPage(termsPage));
+            goContactBtn.addEventListener('click', () => showPage(contactPage));
+            
+            // Product data
+            const products = Array.from(document.querySelectorAll('.card'));
+            let cartItems = [];
+            
+            // Cart drawer elements
+            const cartDrawer = document.getElementById('cartDrawer');
+            const overlay = document.getElementById('drawerOverlay');
+            const cartSummary = document.getElementById('cartSummary');
+            const closeDrawerBtn = document.getElementById('closeDrawer');
+            const cartCountSpan = document.getElementById('cartCount');
+            const cartItemsContainer = document.getElementById('cartItemsContainer');
+            const cartTotalSpan = document.getElementById('cartTotal');
+            const checkoutBtn = document.querySelector('.checkout-btn');
+            const toast = document.getElementById('toastMessage');
+
+            // Checkout preview elements
+            const checkoutItemsPreview = document.getElementById('checkoutItemsPreview');
+            const checkoutTotalPreview = document.getElementById('checkoutTotalPreview');
+
+            // Toast notification function
+            window.showToast = function(text) {
+                toast.textContent = text; 
+                toast.classList.add('show');
+                clearTimeout(toast._timer); 
+                toast._timer = setTimeout(() => toast.classList.remove('show'), 1500);
+            }
+
+            // Update checkout preview
+            function updateCheckoutPreview() {
+                if (!checkoutItemsPreview) return;
+                if (cartItems.length === 0) {
+                    checkoutItemsPreview.innerHTML = '<div class="preview-item"><span>No items</span><span>KSh 0</span></div>';
+                    checkoutTotalPreview.querySelector('span:last-child').innerText = '0';
+                } else {
+                    let html = '';
+                    let total = 0;
+                    cartItems.forEach(item => {
+                        total += item.price;
+                        html += `<div class="preview-item"><span>${item.name}</span><span>KSh ${item.price}</span></div>`;
+                    });
+                    checkoutItemsPreview.innerHTML = html;
+                    checkoutTotalPreview.querySelector('span:last-child').innerText = total;
+                }
+            }
+
+            // Render cart items
+            function renderCart() {
+                cartCountSpan.textContent = cartItems.length;
+                if (cartItems.length === 0) {
+                    cartItemsContainer.innerHTML = '<div class="empty-cart-message">Your cart is empty.</div>';
+                    cartTotalSpan.innerHTML = '0';
+                    checkoutBtn.disabled = true;
+                } else {
+                    let html = '', total = 0;
+                    cartItems.forEach(item => {
+                        total += item.price;
+                        html += `<div class="cart-item">
+                            <div class="cart-item-img"><img src="${item.imgSrc}" alt="${item.name}"></div>
+                            <div class="cart-item-details">
+                                <div class="cart-item-title">${item.name}</div>
+                                <div class="cart-item-price">${item.price}</div>
+                            </div>
+                            <button class="cart-item-remove" data-id="${item.id}">Remove</button>
+                        </div>`;
+                    });
+                    cartItemsContainer.innerHTML = html;
+                    cartTotalSpan.innerHTML = total;
+                    checkoutBtn.disabled = false;
+                    
+                    // Add remove event listeners
+                    document.querySelectorAll('.cart-item-remove').forEach(btn => {
+                        btn.addEventListener('click', (e) => { 
+                            e.stopPropagation(); 
+                            removeFromCart(btn.dataset.id); 
+                        });
+                    });
+                }
+                updateCheckoutPreview();
+            }
+
+            // Add item to cart
+            function addToCart(card) {
+                const name = card.dataset.name;
+                const price = parseFloat(card.dataset.price);
+                const imgSrc = card.querySelector('img').src;
+                const id = name + '-' + Date.now() + '-' + Math.random().toString(36).substr(2, 6);
+                cartItems.push({ id, name, price, imgSrc });
+                renderCart(); 
+                showToast(`✅ Added: ${name}`); 
+                openDrawer();
+            }
+
+            // Remove item from cart
+            function removeFromCart(id) { 
+                cartItems = cartItems.filter(i => i.id !== id); 
+                renderCart(); 
+                showToast('🗑️ Removed'); 
+            }
+
+            // Open cart drawer
+            function openDrawer() { 
+                cartDrawer.classList.add('open'); 
+                overlay.classList.add('show'); 
+            }
+            
+            // Close cart drawer
+            function closeDrawer() { 
+                cartDrawer.classList.remove('open'); 
+                overlay.classList.remove('show'); 
+            }
+
+            // Cart drawer event listeners
+            cartSummary.addEventListener('click', openDrawer);
+            closeDrawerBtn.addEventListener('click', closeDrawer);
+            overlay.addEventListener('click', closeDrawer);
+
+            // Add to cart buttons
+            document.querySelectorAll('.add').forEach(btn => {
+                btn.addEventListener('click', (e) => { 
+                    e.stopPropagation(); 
+                    addToCart(e.target.closest('.card')); 
+                });
+            });
+            
+            // Filter functionality
+            const filterButtons = Array.from(document.querySelectorAll('.filters button'));
+            const searchInput = document.getElementById('searchInput');
+            let activeFilter = 'all';
+
+            function applyFilters() {
+                const term = searchInput.value.trim().toLowerCase();
+                products.forEach(card => {
+                    const name = card.dataset.name.toLowerCase();
+                    const category = card.dataset.category || '';
+                    const cats = category.split(',').map(c => c.trim());
+                    const matchesFilter = activeFilter === 'all' || cats.includes(activeFilter);
+                    const matchesSearch = term === '' || name.includes(term);
+                    card.style.display = (matchesFilter && matchesSearch) ? 'flex' : 'none';
+                });
+            }
+            
+            filterButtons.forEach(btn => btn.addEventListener('click', () => {
+                filterButtons.forEach(b => b.classList.remove('active')); 
+                btn.classList.add('active');
+                activeFilter = btn.dataset.filter; 
+                applyFilters();
+            }));
+            
+            searchInput.addEventListener('input', applyFilters);
+            applyFilters();
+
+            // Close drawer with Escape key
+            document.addEventListener('keydown', (e) => { 
+                if (e.key === 'Escape' && cartDrawer.classList.contains('open')) 
+                    closeDrawer(); 
+            });
+            
+            // Location detection
+            const detectBtn = document.getElementById('detectLocationBtn');
+            const locationText = document.getElementById('locationText');
+            const locationCoords = document.getElementById('locationCoords');
+            const locationAddress = document.getElementById('locationAddress');
+            const locationError = document.getElementById('locationError');
+            const deliveryEstimate = document.getElementById('deliveryEstimate');
+            const deliveryLocationSummary = document.getElementById('deliveryLocationSummary');
+            const deliveryLocationDisplay = document.getElementById('deliveryLocationDisplay');
+            
+            // Load saved location
+            const savedLocation = localStorage.getItem('userLocation');
+            if (savedLocation) {
+                try {
+                    const loc = JSON.parse(savedLocation);
+                    locationText.innerText = '📍 Location saved';
+                    locationCoords.innerText = loc.lat ? `${loc.lat.toFixed(4)}, ${loc.lng.toFixed(4)}` : '—';
+                    if (loc.address) locationAddress.innerText = loc.address;
+                    deliveryEstimate.style.display = 'block';
+                    deliveryLocationSummary.style.display = 'block';
+                    deliveryLocationDisplay.innerText = loc.address || 'Location saved';
+                } catch (e) {}
+            }
+            
+            // Detect location button
+            detectBtn.addEventListener('click', function() {
+                if (!navigator.geolocation) {
+                    locationError.classList.add('show');
+                    locationError.innerText = 'Geolocation not supported';
+                    return;
+                }
+                
+                detectBtn.disabled = true;
+                detectBtn.innerHTML = '<span>⏳</span> Detecting...';
+                locationError.classList.remove('show');
+                
+                navigator.geolocation.getCurrentPosition(
+                    function(position) {
+                        const lat = position.coords.latitude;
+                        const lng = position.coords.longitude;
+                        
+                        locationText.innerText = '📍 Location detected';
+                        locationCoords.innerText = `${lat.toFixed(4)}, ${lng.toFixed(4)}`;
+                        
+                        // Reverse geocoding
+                        fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${lat}&lon=${lng}&zoom=18&addressdetails=1`)
+                            .then(response => response.json())
+                            .then(data => {
+                                let address = '';
+                                if (data.address) {
+                                    const parts = [];
+                                    if (data.address.road) parts.push(data.address.road);
+                                    if (data.address.suburb) parts.push(data.address.suburb);
+                                    if (data.address.city || data.address.town) parts.push(data.address.city || data.address.town);
+                                    if (data.address.county) parts.push(data.address.county);
+                                    address = parts.join(', ') || 'Location detected';
+                                } else {
+                                    address = 'Location detected';
+                                }
+                                
+                                locationAddress.innerText = address;
+                                
+                                const locationData = {
+                                    lat: lat,
+                                    lng: lng,
+                                    address: address,
+                                    timestamp: new Date().toISOString()
+                                };
+                                localStorage.setItem('userLocation', JSON.stringify(locationData));
+                                
+                                deliveryEstimate.style.display = 'block';
+                                deliveryLocationSummary.style.display = 'block';
+                                deliveryLocationDisplay.innerText = address;
+                                
+                                showToast('📍 Location saved');
+                            })
+                            .catch(() => {
+                                const locationData = {
+                                    lat: lat,
+                                    lng: lng,
+                                    address: `${lat.toFixed(4)}, ${lng.toFixed(4)}`,
+                                    timestamp: new Date().toISOString()
+                                };
+                                localStorage.setItem('userLocation', JSON.stringify(locationData));
+                                
+                                deliveryEstimate.style.display = 'block';
+                                deliveryLocationSummary.style.display = 'block';
+                                deliveryLocationDisplay.innerText = `${lat.toFixed(4)}, ${lng.toFixed(4)}`;
+                            })
+                            .finally(() => {
+                                detectBtn.disabled = false;
+                                detectBtn.innerHTML = '<span>🔍</span> Update location';
+                            });
+                    },
+                    function(error) {
+                        detectBtn.disabled = false;
+                        detectBtn.innerHTML = '<span>🔍</span> Try again';
+                        locationError.classList.add('show');
+                        locationError.innerText = '📍 Location permission denied. Please enter manually.';
+                    }
+                );
+            });
+
+            // Save manual address
+            window.saveManualAddress = function() {
+                const address = document.getElementById('manualAddress').value.trim();
+                if (address) {
+                    const locationData = {
+                        address: address,
+                        manual: true,
+                        timestamp: new Date().toISOString()
+                    };
+                    localStorage.setItem('userLocation', JSON.stringify(locationData));
+                    locationText.innerText = '📍 Address saved';
+                    locationCoords.innerText = 'Manual entry';
+                    locationAddress.innerText = address;
+                    deliveryEstimate.style.display = 'block';
+                    deliveryLocationSummary.style.display = 'block';
+                    deliveryLocationDisplay.innerText = address;
+                    showToast('📍 Address saved');
+                }
+            };
+
+            // Initial update
+            updateCheckoutPreview();
+        })();
+    </script>
+</body>
+</html>
